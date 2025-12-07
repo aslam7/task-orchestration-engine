@@ -1,0 +1,11 @@
+const TASK_STATUS = {
+  QUEUED: "QUEUED",
+  WAITING: "WAITING",
+  RUNNING: "RUNNING",
+  COMPLETED: "COMPLETED",
+  FAILED: "FAILED",
+};
+
+module.exports = {
+  TASK_STATUS,
+};
